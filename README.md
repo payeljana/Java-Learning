@@ -1,3 +1,4 @@
+I![GitHub Cover](image.jpeg)
 Java Learning
 
 Hi! I'm Payel Jana, a Computer Science Engineering student.
